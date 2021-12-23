@@ -1,0 +1,1 @@
+Total variation regularization and an edge promoting loss function have been implemented to respectively the generator and discriminators
